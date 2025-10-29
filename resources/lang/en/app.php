@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'dashboard' => 'Dashboard',
+    'profile' => 'Profile',
+    'logout' => 'Log Out',
+    'login' => 'Log in',
+    'register' => 'Register',
+    'email' => 'Email',
+    'password' => 'Password',
+    'remember_me' => 'Remember me',
+    'forgot_password' => 'Forgot your password?',
+    'reset_password' => 'Reset Password',
+    'send_reset_link' => 'Email Password Reset Link',
+    'confirm_password' => 'Confirm Password',
+    'new_password' => 'New Password',
+    'attendance_started' => 'Attendance Started!',
+    'attendance_notification' => 'Attendance for class',
+    'expires_at' => 'Expires at:',
+    'register_attendance' => 'Register Attendance',
+    'close' => 'Close',
+    'email_or_registration' => 'Email or Registration',
+    'enter_email_or_registration' => 'Enter your email or registration number',
+    'forgot_password_message' => 'Forgot your password? No problem. Just let us know your email or registration number and we will email you a password reset link.',
+    'note_students' => 'Note: Students without registered email should contact the administrator.',
+    'was_started' => 'has started',
+];

@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'dashboard' => 'Painel',
+    'profile' => 'Perfil',
+    'logout' => 'Sair',
+    'login' => 'Entrar',
+    'register' => 'Registrar',
+    'email' => 'Email',
+    'password' => 'Senha',
+    'remember_me' => 'Lembrar de mim',
+    'forgot_password' => 'Esqueceu sua senha?',
+    'reset_password' => 'Redefinir Senha',
+    'send_reset_link' => 'Enviar Link de Redefinição',
+    'confirm_password' => 'Confirmar Senha',
+    'new_password' => 'Nova Senha',
+    'attendance_started' => 'Chamada Iniciada!',
+    'attendance_notification' => 'A chamada da turma',
+    'expires_at' => 'Expira às:',
+    'register_attendance' => 'Registrar Presença',
+    'close' => 'Fechar',
+    'email_or_registration' => 'Email ou Matrícula',
+    'enter_email_or_registration' => 'Digite seu email ou matrícula',
+    'forgot_password_message' => 'Esqueceu sua senha? Sem problema. Informe seu email ou matrícula e enviaremos um link para redefinir sua senha.',
+    'note_students' => 'Nota: Alunos que não possuem email cadastrado devem entrar em contato com o administrador.',
+    'was_started' => 'foi iniciada',
+];
